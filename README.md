@@ -41,7 +41,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,988 · **Forks**: 914 · **Open issues**: 870 · **Contributors**: 139
+- **Stars**: 13,986 · **Forks**: 915 · **Open issues**: 870 · **Contributors**: 139
 
 ## Totals (cumulative)
 
@@ -51,12 +51,27 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 3 | 0 | 2 | 0 |
-| last60d | 2026-10-05 | 0 | 0 | 13 | 0 | 3 | 0 |
-| 90d | 2026-09-05 | 0 | 0 | 20 | 0 | 4 | 0 |
-| last180d | 2026-06-07 | 0 | 0 | 24 | 1 | 6 | 0 |
-| 360d | 2025-12-09 | 0 | 0 | 27 | 2 | 8 | 0 |
-| last720d | 2024-12-14 | 0 | 1 | 30 | 4 | 20 | 1 |
+| 30d | 2026-11-05 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-06 | 0 | 0 | 13 | 0 | 3 | 0 |
+| 90d | 2026-09-06 | 0 | 0 | 19 | 0 | 4 | 0 |
+| last180d | 2026-06-08 | 0 | 0 | 24 | 1 | 6 | 0 |
+| 360d | 2025-12-10 | 0 | 0 | 27 | 2 | 8 | 0 |
+| last720d | 2024-12-15 | 0 | 1 | 30 | 4 | 20 | 1 |
+
+## Distribution status
+
+Reported by **48** distros on [repology.org](https://repology.org/project/yapf). **21** are ✅ on the latest upstream release, **26** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.43.0` | ✅ latest |
+| Debian 14 | `0.43.0` | ✅ latest |
+| Debian 13 | `0.40.2` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.43.0` | ✅ latest |
+| Ubuntu 24.04 LTS | `0.33.0` | ⚠️ outdated |
+| Arch | `0.43.0` | ✅ latest |
+| Homebrew | `0.43.0` | ✅ latest |
+| Nix unstable | `0.43.0` | ✅ latest |
 
 ## Improve this data
 
@@ -67,4 +82,4 @@ Install metadata for yapf lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:13:12Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:28:34Z._
