@@ -41,22 +41,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,992 · **Forks**: 920 · **Open issues**: 875 · **Contributors**: 139
+- **Stars**: 13,992 · **Forks**: 921 · **Open issues**: 875 · **Contributors**: 139
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 294 · **Open PRs**: 58 · **Closed issues**: 477 · **Open issues**: 398 · **Commits**: 1355
+- **Releases**: 0 · **Merged PRs**: 294 · **Open PRs**: 62 · **Closed issues**: 478 · **Open issues**: 397 · **Commits**: 1355
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 11 | 0 | 5 | 0 |
-| last60d | 2026-10-28 | 0 | 0 | 17 | 0 | 7 | 0 |
-| 90d | 2026-09-28 | 0 | 0 | 26 | 0 | 8 | 0 |
-| last180d | 2026-06-30 | 0 | 0 | 35 | 0 | 11 | 0 |
-| 360d | 2026-01-01 | 0 | 0 | 37 | 2 | 13 | 0 |
-| last720d | 2025-01-06 | 0 | 1 | 41 | 5 | 22 | 1 |
+| 30d | 2026-11-28 | 0 | 0 | 15 | 0 | 5 | 0 |
+| last60d | 2026-10-29 | 0 | 0 | 21 | 0 | 7 | 0 |
+| 90d | 2026-09-29 | 0 | 0 | 29 | 0 | 8 | 0 |
+| last180d | 2026-07-01 | 0 | 0 | 39 | 0 | 11 | 0 |
+| 360d | 2026-01-02 | 0 | 0 | 41 | 2 | 13 | 0 |
+| last720d | 2025-01-07 | 0 | 1 | 45 | 5 | 22 | 1 |
 
 ## Improve this data
 
@@ -67,4 +67,4 @@ Install metadata for yapf lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:17:31Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:11:53Z._
