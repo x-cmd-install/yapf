@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:27:49Z
+  collectedAt: 2027-01-02T07:00:31Z
 timeline:
   created: 2015-03-18
   lastCommit: 2025-02-10
@@ -17,10 +17,10 @@ timeline:
 popularity:
   star: 13993
   watcher: 193
-  fork: 925
+  fork: 926
   release: 0
   contributor: 139
-  pullRequest: 478
+  pullRequest: 479
   issue: 876
 language:
   Python: 801920
@@ -29,63 +29,63 @@ language:
 totalBytes: 807563
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
-    openPR: 23
+    openPR: 24
     closedIssue: 0
     openIssue: 5
     commit: 0
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 0
-    openPR: 26
+    openPR: 27
     closedIssue: 0
     openIssue: 7
     commit: 0
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 0
-    openPR: 36
+    openPR: 37
     closedIssue: 0
     openIssue: 8
     commit: 0
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 0
-    openPR: 47
+    openPR: 48
     closedIssue: 0
     openIssue: 11
     commit: 0
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 0
-    openPR: 49
+    openPR: 50
     closedIssue: 2
     openIssue: 13
     commit: 0
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
     mergedPR: 1
-    openPR: 53
+    openPR: 54
     closedIssue: 5
     openIssue: 22
     commit: 1
 total:
   release: 0
   mergedPR: 294
-  openPR: 70
+  openPR: 71
   closedIssue: 478
   openIssue: 398
   commit: 1355
 ---
 path: /home/runner/.x-repo/github.com/google/yapf
-collectedAt: 2027-01-01T07:27:50Z
+collectedAt: 2027-01-02T07:00:32Z
 loc:
   Python:
     code: 22235
